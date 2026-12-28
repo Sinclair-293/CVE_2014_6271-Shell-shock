@@ -1,4 +1,4 @@
-## CVE-2014-6271 Shellshock 취약점 탐구
+# CVE-2014-6271 Shellshock 취약점 탐구
 
 ### What is Shellshock?
 
